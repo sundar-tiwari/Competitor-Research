@@ -1,0 +1,6 @@
+.env
+outputs/report_*.md
+data/*.docx
+__pycache__/
+*.pyc
+.DS_Store
